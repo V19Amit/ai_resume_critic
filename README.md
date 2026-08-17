@@ -1,4 +1,5 @@
 <img width="1903" height="873" alt="image" src="https://github.com/user-attachments/assets/ff659c3f-1b9e-496c-b458-e56d61f3f69c" />
+
 # 🧠 ResumeMind — AI-Powered Resume Critic
 
 ResumeMind is an **AI-powered resume analysis and improvement platform** designed to help students and job seekers make their resumes more effective, professional, and job-ready.
